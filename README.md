@@ -6,7 +6,7 @@
 
 > Sorry I'm late — Face ID rejected me three times this morning, so apparently I'm not the person I was yesterday.
 
-It works because the setup is instantly familiar — everyone has been locked out by their own phone — and the punchline quietly turns a tech glitch into an identity crisis. The excuse is specific enough to sound true, yet absurd enough that nobody can really argue with it.
+It works because the setup is instantly familiar — everyone has been locked out by their own phone — and the punchline quietly turns a tech glitch into an identity crisis. The excuse is specific enough to sound true, yet absurd enough that nobody can really argue with it. The Face ID twist works because the phone is treated as the authority on identity, so three rejections become proof — not just a delay, but evidence the speaker has somehow changed overnight.
 
 ## How to run
 
