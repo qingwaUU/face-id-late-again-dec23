@@ -1,4 +1,4 @@
-"""One-line excuse for being late — make.fun bounty entry.
+"""Not Secretly My Neighbour — one-line excuse, make.fun att2 entry.
 
 Writes the entry line to /output/entry.txt by default, or to the
 path given as argv[1] (for local testing).
@@ -8,8 +8,8 @@ import os
 import sys
 
 ENTRY = (
-    "Sorry I'm late — Face ID rejected me three times this morning, "
-    "so apparently I'm not the person I was yesterday."
+    "Sorry I'm late — I signed for my neighbour's parcel, then had "
+    "to prove to the courier I wasn't secretly my neighbour."
 )
 
 assert len(ENTRY) <= 160, f"entry too long: {len(ENTRY)} chars"
