@@ -6,7 +6,17 @@
 
 > Sorry I'm late — I signed for my neighbour's parcel, then had to prove to the courier I wasn't secretly my neighbour.
 
-A tiny neighbourly favour escalates into an identity interrogation in the lobby. The scene is specific and relatable — everyone has taken in a parcel — while the final words flip the helper into the suspect, which is where the laugh lands.
+## The joke
+
+Everyone has signed for a neighbour's parcel; it is the smallest
+possible good deed. The excuse turns on what happens next: the courier
+looks at the helpful signer, looks at the name on the label, and
+decides the two might secretly be the same person. A thirty-second
+favour becomes an identity interrogation in the lobby, and the helper
+ends up cast as the suspect — that flip, landing in the final words,
+is where the laugh lives. It also explains the lateness without any
+grand disaster: no traffic jam, no dead alarm clock, just a courier
+with a clipboard and a suspicion.
 
 ## How to run
 
@@ -16,4 +26,5 @@ python3 main.py out.txt    # or to a path of your choice
 ```
 
 Pure Python standard library; no dependencies. The entry is asserted
-to be at most 160 characters at import time.
+to be at most 160 characters and a single line at import time, so the
+script fails loudly rather than submitting something over the limit.
