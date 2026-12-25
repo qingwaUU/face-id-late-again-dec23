@@ -1,15 +1,17 @@
-"""Not Secretly My Neighbour — Late Again (att2, record-gate rewrite).
+"""Now We're a Committee — Late Again (att3).
 
 A one-line excuse for the make.fun "Late Again" bounty. Running this
 script writes the entry line to /output/entry.txt by default, or to
 whatever path is passed as the first command-line argument, which is
 handy for local testing without touching /output.
 
-The joke: a small neighbourly favour — signing for a parcel — turns
-into a lobby identity interrogation, because the courier decides the
-helpful signer might secretly be the neighbour in disguise. The whole
-entry is a single sentence, kept under the 160-character limit and
-checked with an assertion so it can never silently grow too long.
+The joke: holding an elevator door is the smallest unit of everyday
+politeness, and it is supposed to take two seconds. Here the favour
+chains — the stranger who was held for holds it for the next stranger
+— and the tiny courtesy quietly grows an organisation. Nobody decided
+anything, nobody can leave, and the door is still open. The
+punchline is the final word: a committee, formed entirely out of
+good manners, with the narrator trapped inside it and running late.
 
 Pure Python standard library only; no third-party dependencies.
 """
@@ -17,11 +19,12 @@ Pure Python standard library only; no third-party dependencies.
 import os
 import sys
 
-# The entry line, exactly as submitted. The em dash and the apostrophes
-# are part of the joke's rhythm, so keep them intact when editing.
+# The entry line, exactly as submitted. The em dash sets the pause
+# before the excuse, and the last word carries the whole twist, so
+# keep both intact when editing.
 ENTRY = (
-    "Sorry I'm late — I signed for my neighbour's parcel, then had "
-    "to prove to the courier I wasn't secretly my neighbour."
+    "Sorry I'm late — I held the elevator for a stranger, he held "
+    "it for another stranger, and now we're a committee."
 )
 
 # Bounty rule: one line, at most 160 characters.
